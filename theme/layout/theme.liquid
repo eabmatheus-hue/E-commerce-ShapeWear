@@ -1,0 +1,336 @@
+<!doctype html>
+
+<html class="no-js" lang="{{ request.locale.iso_code }}" dir="{% render 'direction' %}">
+  <head>
+ {%- capture ecom_header_content -%}{%- render 'ecom_header' -%}{%- endcapture -%}{%- unless ecom_header_content contains 'Liquid error' -%}{{ ecom_header_content }}{%- endunless -%}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, height=device-height, minimum-scale=1.0, maximum-scale=5.0">
+
+    <title>{% if page_title == blank %}{{ shop.name }}{% else %}{{ page_title }}{% if current_page != 1 %} &ndash; {{ 'general.page' | t: page: current_page }}{% endif %}{% endif %}</title>
+
+    {%- if page_description -%}
+      <meta name="description" content="{{ page_description | escape }}">
+    {%- endif -%}
+
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    {%- if settings.favicon -%}
+      <link rel="shortcut icon" href="{{ settings.favicon | image_url: width: 96 }}">
+      <link rel="apple-touch-icon" href="{{ settings.favicon | image_url: width: 180 }}">
+    {%- endif -%}
+
+    {%- comment -%}Few prefetch to increase performance on commonly used third-parties{%- endcomment -%}
+    <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+
+    {%- unless settings.heading_font.system? -%}
+      {{- settings.heading_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: 'anonymous' -}}
+    {%- endunless -%}
+
+    {%- unless settings.text_font.system? -%}
+      {{- settings.text_font | font_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: 'anonymous' -}}
+    {%- endunless -%}
+
+    {%- render 'social-meta-tags' -%}
+    {%- render 'microdata-schema' -%}
+    {%- render 'css-variables' -%}
+    {%- render 'js-variables' -%}
+
+    {%- if request.page_type == 'gift_card' -%}
+      <script src="{{ 'vendor/qrcode.js' | shopify_asset_url }}" defer></script>
+    {%- endif -%}
+
+    <script>
+      if (!(HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) {
+        const importMapPolyfill = document.createElement('script');
+        importMapPolyfill.async = true;
+        importMapPolyfill.src = "{{ 'es-module-shims.min.js' | asset_url }}";
+
+        document.head.appendChild(importMapPolyfill);
+      }
+    </script>
+
+    <script type="importmap">
+      {%- comment -%}On Safari 16.3 and lower, a polyfill is used to load importmap{%- endcomment -%}
+      {
+        "imports": {
+          "vendor": "{{ 'vendor.min.js' | asset_url }}",
+          "theme": "{{ 'theme.js' | asset_url }}",
+          "photoswipe": "{{ 'photoswipe.min.js' | asset_url }}"
+        }
+      }
+    </script>
+
+    <script type="module" src="{{ 'vendor.min.js' | asset_url }}"></script>
+    <script type="module" src="{{ 'theme.js' | asset_url }}"></script>
+
+    {{ content_for_header }}
+
+    {{- 'theme.css' | asset_url | stylesheet_tag: preload: true -}}
+    {{- 'shapewear-chile.css' | asset_url | stylesheet_tag -}}
+  </head>
+
+  {% liquid
+    assign features_class = ''
+
+    if settings.show_button_transition
+      assign features_class = features_class | append: 'features--button-transition '
+    endif
+
+    if settings.show_image_zoom_on_hover
+      assign features_class = features_class | append: 'features--zoom-image '
+    endif
+
+    if settings.show_page_transition
+      assign features_class = features_class | append: 'features--page-transition '
+    endif
+  %}
+
+  <body class="{{ features_class }} color-scheme color-scheme--{{ settings.default_color_scheme.id }}">
+    {%- render 'shadow-dom-templates' -%}
+
+    <loading-bar class="loading-bar" aria-hidden="true"></loading-bar>
+    <a href="#main" allow-hash-change class="skip-to-content sr-only">{{ 'general.accessibility.skip_to_content' | t }}</a>
+
+    <span id="header-scroll-tracker" style="position: absolute; width: 1px; height: 1px; top: var(--header-scroll-tracker-offset, 10px); left: 0;">
+      {%- comment -%}
+        This allows our theme to track when the user has scrolled a given amount of pixels, without relying on a global scroll listener. This helps
+        to improve performance and reduce reflows.
+      {%- endcomment -%}
+    </span>
+
+    {%- if request.page_type != 'password' -%}
+      {%- sections 'header-group' -%}
+      {%- sections 'overlay-group' -%}
+    {%- endif -%}
+
+    <main id="main" class="anchor">
+      {{ content_for_layout }}
+
+      {%- comment -%}
+      IMPLEMENTATION NOTE: For best semantics, having the footer group outside the main would be slightly better, but
+        moving it inside the main allows to have all the sections (including sections inside the footer group) to be
+        consecutive, and hence having a cleaner margin collapsing management.
+      {%- endcomment -%}
+      {%- if request.page_type != 'password' -%}
+        {%- sections 'footer-group' -%}
+      {%- endif -%}
+    </main>
+<script>
+(function () {
+  console.log('[UNICO-TRAD] script carregado');
+
+  // Textos simples
+  const textMap = {
+    "Voltar": "Volver",
+
+    "Pedido realizado": "Pedido realizado",
+    "Pedido confirmado": "Pedido confirmado",
+    "Pedido coletado": "Pedido recolectado",
+    "Pedido separado": "Pedido separado",
+    "Pedido postado": "Pedido despachado",
+    "Centro de distribuição": "Centro de distribución",
+    "Saída do centro de distribuição": "Salida del centro de distribución",
+    "Em trânsito": "En tránsito",
+    "Saiu para entrega": "Salió para entrega",
+    "Pedido Entregue": "Pedido entregado",
+
+    "Recebido no centro de transporte de partida": "Recibido en el centro de transporte de salida",
+    "Aviso da transportadora": "Aviso de la transportadora",
+    "Em processamento no centro de triagem": "En procesamiento en el centro de clasificación",
+    "O pacote saiu do armazém de consolidação": "El paquete salió del almacén de consolidación",
+    "Pacote sendo processado no armazém": "Paquete siendo procesado en el almacén",
+    "No armazém de consolidação": "En el almacén de consolidación",
+    "Recebido pela transportadora": "Recibido por la transportadora",
+
+    // Formulário inicial
+    "Localizar": "TRACKEAR",
+    "ou": "o"
+  };
+
+  // Placeholders
+  const placeholderMap = {
+    "E-mail/Telefone": "Correo/Teléfono",
+    "Número do Pedido": "Número de pedido",
+    "Número de Rastreio": "Número de seguimiento"
+  };
+
+  function translateTextNodes(root) {
+    const walker = document.createTreeWalker(
+      root,
+      NodeFilter.SHOW_TEXT,
+      null,
+      false
+    );
+
+    let node;
+    while ((node = walker.nextNode())) {
+      const original = node.nodeValue;
+      const trimmed = original.trim();
+      if (!trimmed) continue;
+
+      const translated = textMap[trimmed];
+      if (translated) {
+        node.nodeValue = original.replace(trimmed, translated);
+      }
+    }
+  }
+
+  function translatePlaceholders(root) {
+    const fields = root.querySelectorAll('input[placeholder], textarea[placeholder]');
+    fields.forEach(function (el) {
+      const ph = el.getAttribute('placeholder');
+      const translated = placeholderMap[ph] || textMap[ph];
+      if (translated) el.setAttribute('placeholder', translated);
+    });
+  }
+
+  function translateButtons(root) {
+    const buttons = root.querySelectorAll('button, input[type="submit"], input[type="button"]');
+    buttons.forEach(function (el) {
+      // value de input
+      if (el.value) {
+        const t = textMap[el.value] || placeholderMap[el.value];
+        if (t) el.value = t;
+      }
+      // texto interno de <button>
+      const txt = el.textContent.trim();
+      if (txt) {
+        const t2 = textMap[txt] || placeholderMap[txt];
+        if (t2) el.textContent = el.textContent.replace(txt, t2);
+      }
+    });
+  }
+
+  function translateAll(root) {
+    try {
+      translateTextNodes(root);
+      translatePlaceholders(root);
+      translateButtons(root);
+    } catch (e) {
+      console.error('[UNICO-TRAD] erro em translateAll', e);
+    }
+  }
+
+  // função que tenta encontrar o container e ligar o observer
+  function initObserver() {
+    const container = document.querySelector('#rastreio_unico');
+    if (!container) {
+      return false;
+    }
+
+    console.log('[UNICO-TRAD] #rastreio_unico encontrado, ligando observer');
+
+    const observer = new MutationObserver(function () {
+      observer.disconnect();
+      translateAll(container);
+      observer.observe(container, { childList: true, subtree: true });
+    });
+
+    observer.observe(container, { childList: true, subtree: true });
+
+    // já traduz o que tiver lá dentro neste momento
+    translateAll(container);
+
+    return true;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    console.log('[UNICO-TRAD] DOMContentLoaded');
+
+    // 1) Tradução inicial da página (formulário etc.)
+    translateAll(document.body);
+
+    // 2) Tenta achar o container imediatamente
+    if (initObserver()) return;
+
+    console.warn('[UNICO-TRAD] #rastreo_unico ainda não existe, iniciando polling');
+
+    // 3) Se ainda não existe, tenta de novo algumas vezes
+    let tries = 0;
+    const maxTries = 20; // ~10 segundos se intervalo = 500ms
+
+    const intervalId = setInterval(function () {
+      tries++;
+      if (initObserver()) {
+        clearInterval(intervalId);
+        return;
+      }
+      if (tries >= maxTries) {
+        console.error('[UNICO-TRAD] não encontrou #rastreo_unico após várias tentativas');
+        clearInterval(intervalId);
+      }
+    }, 500);
+  });
+})();
+</script>
+
+<script>
+(function() {
+  // Configurações — ajuste conforme sua loja
+  var PARCELAS = 12;
+  var JUROS = 20; // acréscimo total usado no parcelamento em 12x
+
+  function formatBRL(value) {
+    return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  }
+
+  function injectPriceExtras() {
+    // Tag de desconto
+    var priceEl = document.querySelector('.price-list .price--current .price');
+    var compareEl = document.querySelector('.price-list .price--compare .price');
+
+    // Remove badges anteriores para não duplicar
+    document.querySelectorAll('.price-badge-discount, .custom-installments').forEach(function(el) {
+      el.remove();
+    });
+
+    if (priceEl && compareEl) {
+      var currentText = priceEl.textContent.replace(/[^\d,]/g, '').replace(',', '.');
+      var compareText = compareEl.textContent.replace(/[^\d,]/g, '').replace(',', '.');
+      var current = parseFloat(currentText);
+      var compare = parseFloat(compareText);
+
+      if (compare > current) {
+        var pct = Math.round((1 - current / compare) * 100);
+        var badge = document.createElement('span');
+        badge.className = 'price-badge-discount';
+        badge.textContent = '-' + pct + '%';
+        priceEl.parentNode.insertAdjacentElement('afterend', badge);
+      }
+
+      // Parcelamento
+      var installmentValue = (current * (1 + JUROS / 100)) / PARCELAS;
+      var installEl = document.createElement('span');
+      installEl.className = 'custom-installments';
+      installEl.textContent = 'em até ' + PARCELAS + 'x de ' + formatBRL(installmentValue) + (JUROS === 0 ? ' sem juros' : '');
+
+      var priceBlock = document.querySelector('[data-block-type="price"]') 
+                    || document.querySelector('.price-list');
+      if (priceBlock) {
+        priceBlock.insertAdjacentElement('afterend', installEl);
+      }
+    }
+  }
+
+  // Roda na carga e quando variante muda
+  document.addEventListener('DOMContentLoaded', injectPriceExtras);
+  document.addEventListener('variant:changed', injectPriceExtras);
+  // Fallback com observer para temas que atualizam o preço via JS
+  var observer = new MutationObserver(function(mutations) {
+    mutations.forEach(function(m) {
+      if (m.target.closest && m.target.closest('.price-list')) {
+        injectPriceExtras();
+      }
+    });
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    var priceList = document.querySelector('.price-list');
+    if (priceList) {
+      observer.observe(priceList, { childList: true, subtree: true, characterData: true });
+    }
+  });
+})();
+</script>
+
+{%- capture ecom_footer_content -%}{%- render 'ecom_footer' -%}{%- endcapture -%}{%- unless ecom_footer_content contains 'Liquid error' -%}{{ ecom_footer_content }}{%- endunless -%}</body>
+</html>

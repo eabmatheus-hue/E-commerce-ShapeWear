@@ -1,0 +1,38 @@
+/*
+  Shapewear Chile — camada visual própria.
+  Não usar identidade, assets ou copy de VANT/Sunset Club/Red Beach.
+*/
+:root {
+  --sw-beige: #f5ebdd;
+  --sw-ink: #302326;
+  --sw-red: #b00020;
+  --sw-green: #163c32;
+  --sw-gold: #c8a15a;
+  --sw-rose: #b9787d;
+}
+
+.sw-theme-surface {
+  background: var(--sw-beige);
+  color: var(--sw-ink);
+}
+
+.sw-theme-primary {
+  background: var(--sw-red);
+  color: #fff;
+}
+
+.sw-theme-secondary {
+  background: var(--sw-green);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
