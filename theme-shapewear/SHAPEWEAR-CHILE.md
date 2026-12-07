@@ -6,7 +6,7 @@ Esta pasta usa o código oficial do Shopify Horizon como base e recebe as person
 - Loja: `usesunsetclub.myshopify.com`.
 - Tema remoto: `198697091438`.
 - O tema ativo e o rascunho antigo não são alterados por este checkout.
-- A futura adaptação usará espanhol chileno e a paleta `Navidad clásica`. A prévia técnica ainda contém conteúdo histórico VANT em português; preços, avaliações, contatos e políticas não constituem informações aprovadas da nova marca.
+- A copy das páginas principais foi adaptada para espanhol chileno e Natal no verão, com a paleta aprovada. Os textos de avaliações ficam como `xxxxxxxx`; números de vendas e claims sem comprovação foram removidos. Preços e políticas permanecem placeholders até validação comercial.
 
 ## Implementado e conferido em 7 de dezembro de 2026
 
@@ -39,3 +39,14 @@ Esta pasta usa o código oficial do Shopify Horizon como base e recebe as person
 - Rosa queimado de apoio: `#B9787D`
 
 O conteúdo comercial, imagens e produto ainda precisam ser substituídos por material autorizado da nova marca.
+
+
+## Copy de Natal — 7 de dezembro de 2026
+
+- Homepage, coleção e PDP genérica sincronizadas em espanhol chileno para o tema rascunho `198697091438`; tema permanece não publicado.
+- Oferta sazonal apresentada como “Lleva 2 y paga 1”; preço, vigência e condições de desconto marcados para confirmação.
+- Blocos de avaliações preservados com `xxxxxxxx`, conforme instrução. Métricas não verificadas, alegações de frete grátis e políticas herdadas foram removidas ou substituídas por placeholders.
+- Guia de tallas antiga de camisetas foi substituída por aviso até validar medidas reais de shapewear.
+- Paleta global do Horizon ajustada para bege `#F5EBDD`, texto `#302326`, vermelho `#B00020`, verde `#163C32` e dourado `#C8A15A`.
+- A Shopify rejeitou cinco nomes de seção por excederem o limite de 25 caracteres; os rótulos foram encurtados e reenviados com sucesso.
+- Preços exibidos pelo Shopify e catálogo seguem os dados da loja hospedeira; moeda CLP, produtos, descontos, idioma publicado, frete e políticas dependem de configuração comercial separada.
