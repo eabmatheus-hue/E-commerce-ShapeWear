@@ -43,7 +43,7 @@ O conteúdo comercial, imagens e produto ainda precisam ser substituídos por ma
 
 ## Copy de Natal — 7 de dezembro de 2026
 
-- Homepage, coleção e PDP genérica sincronizadas em espanhol chileno para o tema rascunho `198697091438`; tema permanece não publicado.
+- Homepage, coleção e templates padrão e alternativos de produto sincronizados em espanhol chileno para o tema rascunho `198697091438`; tema permanece não publicado.
 - Oferta sazonal apresentada como “Lleva 2 y paga 1”; preço, vigência e condições de desconto marcados para confirmação.
 - Blocos de avaliações preservados com `xxxxxxxx`, conforme instrução. Métricas não verificadas, alegações de frete grátis e políticas herdadas foram removidas ou substituídas por placeholders.
 - Guia de tallas antiga de camisetas foi substituída por aviso até validar medidas reais de shapewear.
