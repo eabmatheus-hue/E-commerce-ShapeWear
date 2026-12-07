@@ -25,6 +25,13 @@ Projeto independente para validar uma operação de dropshipping no Chile, com l
 
 VANT, ZAYA, SDZ, Red Beach/Sunset Club, Creators by MTH e Corpo Bonito são referências separadas. Nenhum nome, preço, claim, review, imagem, política, dado de cliente ou identidade dessas operações está aprovado para esta marca.
 
-## Estado
+## Estado e conexão Shopify
 
-Migração das personalizações autorizadas para a base Horizon em andamento, adaptada para espanhol chileno e Natal no verão. Copy das páginas principais, templates alternativos e paleta sincronizados ao tema rascunho não publicado `198697091438`. Implementação em `theme-shapewear/`, independente do repositório Sunset. Destino: tema não publicado `198697091438` na loja `usesunsetclub.myshopify.com`. O tema publicado e o rascunho original permanecem preservados. Consulte `theme-shapewear/SHAPEWEAR-CHILE.md` para o estado técnico e as pendências. Publicação e alterações de catálogo continuam fora do escopo autorizado.
+A loja de trabalho agora é **ShapeWear** (`eqpici-ve.myshopify.com`). O Shopify CLI foi autenticado com uma conta que tem acesso a essa loja; `shopify theme list --store eqpici-ve.myshopify.com` confirmou:
+
+- Tema ativo: `E-commerce - ShapeWear - Chile` — `191678283859`.
+- Tema não publicado: `Horizon` — `191678218323`.
+
+O tema ativo é a versão atual indicada pelo usuário e serve como referência de continuidade. O rascunho antigo `198697091438` em `usesunsetclub.myshopify.com` é histórico; não use mais a Sunset como destino deste projeto. Para inspeções do CLI, informe explicitamente `--store eqpici-ve.myshopify.com`. Antes de futuras alterações de tema, trabalhe em uma cópia não publicada do tema ativo; não envie alterações diretamente para o tema ativo sem autorização específica.
+
+O conector Shopify também foi conferido: loja `ShapeWear`, domínio `eqpici-ve.myshopify.com`, moeda BRL e fuso `America/Fortaleza`. O repositório remoto `origin` permanece `https://github.com/eabmatheus-hue/E-commerce-ShapeWear.git`, separado do projeto Sunset. Consulte `theme-shapewear/SHAPEWEAR-CHILE.md` para o estado técnico e as pendências. Nesta verificação, nenhum tema foi alterado ou publicado.

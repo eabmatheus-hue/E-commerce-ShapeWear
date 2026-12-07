@@ -2,11 +2,14 @@
 
 Esta pasta usa o código oficial do Shopify Horizon como base e recebe as personalizações VANT. A migração está em andamento: não corresponde ainda à preservação integral de todos os comportamentos do tema original. Os arquivos globais proprietários do Prestige (theme.js, theme.css, vendor e shadow DOM) não foram incorporados à base.
 
-- Destino remoto: tema não publicado `Rascunho - Shapewear Chile — Horizon limpo`.
-- Loja: `usesunsetclub.myshopify.com`.
-- Tema remoto: `198697091438`.
-- O tema ativo e o rascunho antigo não são alterados por este checkout.
-- A copy das páginas principais foi adaptada para espanhol chileno e Natal no verão, com a paleta aprovada. Os textos de avaliações ficam como `xxxxxxxx`; números de vendas e claims sem comprovação foram removidos. Preços e políticas permanecem placeholders até validação comercial.
+- Loja de trabalho atual: `ShapeWear` — `eqpici-ve.myshopify.com`.
+- Tema ativo confirmado pelo Shopify CLI: `E-commerce - ShapeWear - Chile`, ID `191678283859` (`live`).
+- Tema não publicado disponível na loja: `Horizon`, ID `191678218323`; ainda não foi confirmado como cópia do tema ativo.
+- CLI e conector Shopify estão autenticados na loja ShapeWear. Conferência do CLI: `shopify theme list --store eqpici-ve.myshopify.com`.
+- O antigo rascunho `198697091438` em `usesunsetclub.myshopify.com` é apenas histórico e não deve ser usado como destino deste projeto.
+- O remoto Git `origin` é `https://github.com/eabmatheus-hue/E-commerce-ShapeWear.git`, repositório separado do Sunset Club.
+- A copy do tema está adaptada ao espanhol chileno e Natal no verão. Textos de avaliações ficam como `x`; números de vendas e claims sem comprovação foram removidos. Preços e políticas permanecem placeholders até validação comercial.
+- O tema ativo é a referência atual. Antes de futuras alterações, crie ou selecione uma cópia não publicada dele; esta verificação não editou nem publicou tema algum.
 
 ## Implementado e conferido em 7 de dezembro de 2026
 
@@ -27,26 +30,33 @@ Esta pasta usa o código oficial do Shopify Horizon como base e recebe as person
 - Validar todos os scripts de oferta, contadores, popups e ações de kit; copiar um arquivo não comprova integração funcional.
 - Coleções, menus e algumas imagens VANT referenciados não existem na loja Sunset. Não foram criados dados de backend. Algumas vitrines exibem placeholders e páginas nativas usam o catálogo da loja hospedeira.
 - Revisar proveniência de cada componente antes de afirmar remoção integral de código licenciado. Prefixo VANT, isoladamente, não comprova autoria.
-- A implementação atual está local e no rascunho Shopify. O registro desta etapa é separado no repositório E-commerce-ShapeWear; código e mídia da migração ainda aguardam revisão de proveniência antes da sincronização integral ao repositório público.
+- O tema ativo recém-confirmado é a referência de continuidade na loja ShapeWear. O histórico Shopify e o repositório E-commerce-ShapeWear são separados de Sunset Club; não trate dados da loja antiga como dados comerciais da ShapeWear.
 
 ## Paleta aprovada
 
-- Bege cálido: `#F5EBDD`
+- Vermelho principal: `#B00020`
+- Verde secundário: `#163C32`
+- Branco suave: `#F5F5F7`
 - Texto escuro: `#302326`
-- Vermelho natalino: `#B00020`
-- Verde bosque: `#163C32`
 - Ouro suave: `#C8A15A`
-- Rosa queimado de apoio: `#B9787D`
 
 O conteúdo comercial, imagens e produto ainda precisam ser substituídos por material autorizado da nova marca.
 
 
 ## Copy de Natal — 7 de dezembro de 2026
 
-- Homepage, coleção e templates padrão e alternativos de produto sincronizados em espanhol chileno para o tema rascunho `198697091438`; tema permanece não publicado.
+- Homepage, coleção e templates padrão e alternativos de produto sincronizados em espanhol chileno para o tema ativo `191678283859` da nova loja ShapeWear; a publicação foi feita pelo usuário e não foi alterada nesta verificação.
 - Oferta sazonal apresentada como “Lleva 2 y paga 1”; preço, vigência e condições de desconto marcados para confirmação.
 - Blocos de avaliações preservados com `xxxxxxxx`, conforme instrução. Métricas não verificadas, alegações de frete grátis e políticas herdadas foram removidas ou substituídas por placeholders.
 - Guia de tallas antiga de camisetas foi substituída por aviso até validar medidas reais de shapewear.
-- Paleta global do Horizon ajustada para bege `#F5EBDD`, texto `#302326`, vermelho `#B00020`, verde `#163C32` e dourado `#C8A15A`.
+- Paleta global ajustada para vermelho principal `#B00020`, verde secundário `#163C32`, branco suave `#F5F5F7`, texto `#302326` e ouro `#C8A15A`.
 - A Shopify rejeitou cinco nomes de seção por excederem o limite de 25 caracteres; os rótulos foram encurtados e reenviados com sucesso.
 - Preços exibidos pelo Shopify e catálogo seguem os dados da loja hospedeira; moeda CLP, produtos, descontos, idioma publicado, frete e políticas dependem de configuração comercial separada.
+
+
+## Reconexão da loja — 7 de dezembro de 2026
+
+- Shopify CLI autenticado na conta com acesso à ShapeWear; acesso validado ao tema ativo e ao rascunho Horizon.
+- Conector Shopify trocado da conexão anterior para a loja `eqpici-ve.myshopify.com`; `store_info` confirmou nome e domínio.
+- GitHub `origin` conferido no repositório independente `eabmatheus-hue/E-commerce-ShapeWear`.
+- Os temas da Sunset Club não foram usados nem alterados neste procedimento.
