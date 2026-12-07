@@ -27,4 +27,4 @@ VANT, ZAYA, SDZ, Red Beach/Sunset Club, Creators by MTH e Corpo Bonito são refe
 
 ## Estado
 
-Fase 0 — inteligência e desenho do MVP. Nenhum produto, domínio, anúncio, tema ou publicação está aprovado.
+Migração das personalizações VANT para a base oficial Horizon em andamento, autorizada em rascunho. Implementação em `theme-shapewear/`, independente do repositório Sunset. Destino: tema não publicado `198697091438` na loja `usesunsetclub.myshopify.com`. O tema publicado e o rascunho original permanecem preservados. Consulte `theme-shapewear/SHAPEWEAR-CHILE.md` para o estado técnico e as pendências. Publicação e alterações de catálogo continuam fora do escopo autorizado.
