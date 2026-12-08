@@ -1,0 +1,23 @@
+fontes-vant/
+deepl-piloto-3-resultado.json
+deepl-lote-16-resultado.json
+deepl-lote-16-revisado.json
+deepl-lote-16-revisado-v2.json
+catalogo-fonte-shapermint.json
+catalogo-fonte-shapermint-colecoes.json
+shopify-productset-colecoes-adicionais.jsonl
+shopify-colecoes-shapermint.jsonl
+shopify-productset-305.jsonl
+shopify-productset-piloto.json
+shopify-productset-304.jsonl
+theme-horizon-clean/
+theme-horizon-official/
+# O rascunho original tem dependências de terceiros; preservar apenas localmente.
+theme/*
+!theme/README.md
+!theme/assets/
+theme/assets/*
+!theme/assets/shapewear-chile.css
+!theme/layout/
+theme/layout/*
+!theme/layout/theme.liquid
