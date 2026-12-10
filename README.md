@@ -20,6 +20,7 @@ Projeto independente para validar uma operação de dropshipping no Chile, com l
 - `04-arquitetura-loja.md`: estrutura sugerida da loja, PDP e checkout.
 - `05-checklist-validacao.md`: tarefas e critérios para sair da hipótese.
 - `06-fontes-e-proveniencia.md`: fontes locais, conversas, GitHub e web, com limites de uso.
+- `07-briefing-pdp-moldea.md`: nova direção leve e minimalista e estrutura funcional da página de produto, com dependências e regras para implementação.
 
 ## Regra de proveniência
 
