@@ -60,3 +60,14 @@ O conteúdo comercial, imagens e produto ainda precisam ser substituídos por ma
 - Conector Shopify trocado da conexão anterior para a loja `eqpici-ve.myshopify.com`; `store_info` confirmou nome e domínio.
 - GitHub `origin` conferido no repositório independente `eabmatheus-hue/E-commerce-ShapeWear`.
 - Os temas da Sunset Club não foram usados nem alterados neste procedimento.
+
+
+## Atualização de direção — 10 de dezembro de 2026
+
+O registro acima descreve o estado e as decisões técnicas documentadas em 7 de dezembro de 2026. A orientação mais recente do usuário é desenvolver o site da **Moldea** em uma direção leve, minimalista e mais próxima da experiência de produto da Shapermint, afastando-se da estética streetwear inspirada na VANT.
+
+Para futuras alterações visuais, o tema indicado é o rascunho **“Moldea ShapeWear - Chile 🇨🇱”**, visto no admin da Shopify. Confirmar seu ID e estado antes de editar. Não alterar o tema publicado como parte desta orientação.
+
+As cores vermelha, verde, dourada, branca e bege anotadas acima pertencem à campanha de Natal e não definem a identidade permanente da Moldea. A escolha de fontes, paleta de marca e composição visual continua em aberto.
+
+A arquitetura funcional da PDP está documentada em [07-briefing-pdp-moldea.md](../07-briefing-pdp-moldea.md). O PDF correspondente define blocos, conteúdo e comportamento; deixa a composição visual detalhada para uma etapa posterior. Esta atualização registra a direção e não muda o código nem configurações Shopify.
