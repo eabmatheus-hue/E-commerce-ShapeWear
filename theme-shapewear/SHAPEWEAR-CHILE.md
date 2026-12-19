@@ -2,10 +2,10 @@
 
 Esta pasta usa o código oficial do Shopify Horizon como base e recebe as personalizações VANT. A migração está em andamento: não corresponde ainda à preservação integral de todos os comportamentos do tema original. Os arquivos globais proprietários do Prestige (theme.js, theme.css, vendor e shadow DOM) não foram incorporados à base.
 
-- Loja de trabalho atual: `ShapeWear` — `eqpici-ve.myshopify.com`.
-- Tema ativo confirmado pelo Shopify CLI: `E-commerce - ShapeWear - Chile`, ID `191678283859` (`live`).
-- Tema não publicado disponível na loja: `Horizon`, ID `191678218323`; ainda não foi confirmado como cópia do tema ativo.
-- CLI e conector Shopify estão autenticados na loja ShapeWear. Conferência do CLI: `shopify theme list --store eqpici-ve.myshopify.com`.
+- Loja padrão da Moldea — `shapewear-cl.myshopify.com`. Consulte o [estado atual](../README.md#estado-e-conexão-shopify) antes de editar.
+
+## Histórico da loja temporária
+
 - O antigo rascunho `198697091438` em `usesunsetclub.myshopify.com` é apenas histórico e não deve ser usado como destino deste projeto.
 - O remoto Git `origin` é `https://github.com/eabmatheus-hue/E-commerce-ShapeWear.git`, repositório separado do Sunset Club.
 - A copy do tema está adaptada ao espanhol chileno e Natal no verão. Textos de avaliações ficam como `x`; números de vendas e claims sem comprovação foram removidos. Preços e políticas permanecem placeholders até validação comercial.

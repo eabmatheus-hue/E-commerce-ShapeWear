@@ -28,13 +28,9 @@ VANT, ZAYA, SDZ, Red Beach/Sunset Club, Creators by MTH e Corpo Bonito são refe
 
 ## Estado e conexão Shopify
 
-A loja de trabalho agora é **ShapeWear** (`eqpici-ve.myshopify.com`). O Shopify CLI foi autenticado com uma conta que tem acesso a essa loja; `shopify theme list --store eqpici-ve.myshopify.com` confirmou:
+A loja padrão é **Moldea ShapeWear** em [moldeashapewear.com](https://moldeashapewear.com). [Administrador](https://admin.shopify.com/store/shapewear-cl/themes) · `shapewear-cl.myshopify.com`.
 
-- Tema ativo: `E-commerce - ShapeWear - Chile` — `191678283859`.
-- Tema não publicado: `Horizon` — `191678218323`.
-
-O tema ativo é a versão atual indicada pelo usuário e serve como referência de continuidade. O rascunho antigo `198697091438` em `usesunsetclub.myshopify.com` é histórico; não use mais a Sunset como destino deste projeto. Para inspeções do CLI, informe explicitamente `--store eqpici-ve.myshopify.com`. Antes de futuras alterações de tema, trabalhe em uma cópia não publicada do tema ativo; não envie alterações diretamente para o tema ativo sem autorização específica.
-
-**Atualização de direção em 10 de dezembro de 2026:** para o próximo trabalho visual, o usuário indicou o tema em rascunho **“Moldea ShapeWear - Chile 🇨🇱”** como alvo. Confirmar o ID e o estado desse rascunho na Shopify antes de implementar. Esta instrução prevalece sobre a orientação técnica registrada anteriormente de usar uma cópia do tema ativo.
-
-O conector Shopify também foi conferido: loja `ShapeWear`, domínio `eqpici-ve.myshopify.com`, moeda BRL e fuso `America/Fortaleza`. O repositório remoto `origin` permanece `https://github.com/eabmatheus-hue/E-commerce-ShapeWear.git`, separado do projeto Sunset. Consulte `theme-shapewear/SHAPEWEAR-CHILE.md` para o histórico técnico e as pendências. Nenhum tema foi alterado ou publicado nesta atualização.
+- Em 19/12/2026, o tema ativo da origem `eqpici-ve.myshopify.com` (191791136851) foi copiado e publicado como **Moldea ShapeWear Chile** (171129012459). Tema anterior no destino para reversão — Prestige (158008705259).
+- A CLI usa a loja definitiva por padrão na raiz e em `theme-shapewear`. Confirme com `shopify theme list`. Em outros diretórios, informe `--store shapewear-cl.myshopify.com`.
+- Antes de editar, baixe o tema ativo com `shopify theme pull --live --store shapewear-cl.myshopify.com --path <pasta-vazia>`. Trabalhe em rascunho e publique apenas com autorização. Os diretórios históricos não reproduzem necessariamente a versão em produção.
+- A auditoria de 08/12 e os IDs de produtos e coleções da loja temporária são históricos. Consulte os IDs do destino antes de cadastrar produtos ou associar menus, arquivos e coleções.

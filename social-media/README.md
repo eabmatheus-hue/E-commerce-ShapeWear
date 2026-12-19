@@ -10,7 +10,7 @@
 |---|---|---|
 | Identidade | Em 15/12, a direção escolhida foi o M orgânico com a assinatura Moldea ShapeWear em preto `#0A0A0A` e branco `#F5F5F7`. | Selecionar o avatar. Gorro, vermelho, dourado e verde ficam na campanha de Natal. |
 | Instagram | O plano previa criar a conta em 14/12 e começar a publicar em 15/12. Execução sem confirmação. | Conferir @ oficial, foto, bio, link, posts existentes e quem responde em espanhol. |
-| Loja | A [auditoria de 08/12](../13-produtos-publicados-e-colecoes-shapermint.md) registrou 412 produtos e 48 coleções publicadas. Em 15/12, a [home](https://eqpici-ve.myshopify.com/) e a [coleção de sostenes](https://eqpici-ve.myshopify.com/collections/bras) abriram sem senha, com links de produtos e indicação de CLP. | Escolher a peça piloto e conferir disponibilidade, medidas e compra no celular. O acesso às páginas só confirma a vitrine. |
+| Loja | Loja definitiva — [Moldea](https://moldeashapewear.com). Os dados a seguir são da loja temporária. A [auditoria de 08/12](../13-produtos-publicados-e-colecoes-shapermint.md) registrou 412 produtos e 48 coleções publicadas. Em 15/12, a [home](https://eqpici-ve.myshopify.com/) e a [coleção de sostenes](https://eqpici-ve.myshopify.com/collections/bras) abriram sem senha, com links de produtos e indicação de CLP. | Escolher a peça piloto e conferir disponibilidade, medidas e compra no celular. O acesso às páginas só confirma a vitrine. |
 | Meta | A configuração e o início de campanhas seguem sem confirmação. O plano propõe avaliar um teste em 18/12. | Conferir portfólio, Página, Instagram, conta de anúncios, pagamento, limite aprovado e eventos antes de investir. |
 
 ## Direção editorial
